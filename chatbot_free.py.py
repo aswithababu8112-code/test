@@ -1,6 +1,6 @@
 from openai import OpenAI
 
-# Reads your key from the GROQ_API_KEY environment variable
+# Reads your key from the GROQ_API_KEY environment variable key
 import os
 
 client = OpenAI(
